@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote of the Day</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+        <span class="theme-icon" id="themeIcon">🌙</span>
+    </button>
+    
+    <div class="container">
+        <h1 class="main-heading">Quote of the Day</h1>
+        
+        <div class="date-display" id="dateDisplay"></div>
+        
+        <div class="quote-box" id="quoteBox">
+            <p id="quote">Loading your daily inspiration...</p>
+        </div>
+
+        <button onclick="generateQuote(false)" class="btn">Get New Quote</button>
+        
+        <div class="history-section">
+            <div class="history-header">
+                <h2>Quote History</h2>
+                <button onclick="clearHistory()" class="btn-clear">Clear History</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <p class="no-history">No quotes viewed yet. Get your first quote!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
